@@ -37,7 +37,7 @@
     const colors = {
       1: "hsl(" + member.hue + " 75% 62%)",
       2: "hsl(" + ((member.hue + 50) % 360) + " 85% 72%)",
-      3: "#fffffa"
+      3: "#ffffff"
     };
     member.sprite.forEach((row, y) => {
       row.forEach((value, x) => {
